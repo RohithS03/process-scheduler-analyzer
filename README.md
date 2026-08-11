@@ -1,42 +1,108 @@
-# ⚙️ Process Scheduler Analyzer
+# Process Scheduler Analyzer
 
-> **Operating Systems CPU Scheduling Simulation & Performance Benchmarking Suite**
+## 1. Title & Overview
+A CPU process scheduling algorithm simulator and performance analyzer written in C.
 
-![C](https://img.shields.io/badge/C-11-00599C?style=for-the-badge&logo=c)
-![POSIX](https://img.shields.io/badge/POSIX-Systems-black?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+## 2. Objective
+To simulate and compare different CPU scheduling algorithms.
 
----
+## 3. Vision
+To provide a complete teaching and testing tool for CPU scheduling.
 
-## 📌 Overview
+## 4. Problem Statement
+Understanding CPU scheduling requires complex time-based calculations which are prone to manual error.
 
-**Process Scheduler Analyzer** is a C-based systems programming suite that simulates and compares classic Operating System CPU scheduling algorithms. It computes metrics including **Turnaround Time (TAT)**, **Waiting Time (WT)**, and **Response Time (RT)**.
+## 5. Key Features
+- Supports FCFS, SJF, Priority, and Round Robin.
+- Gantt chart generation.
 
----
+## 6. Concepts Demonstrated
+- Operating system scheduling.
+- Resource allocation.
 
-## ✨ Implemented Scheduling Algorithms
+## 7. Technology Stack
+- C language.
 
-- 🔹 **FCFS** (First-Come, First-Served)
-- 🔹 **SJF** (Shortest Job First - Preemptive & Non-Preemptive)
-- 🔹 **Round Robin (RR)** (Configurable Time Quantum)
-- 🔹 **Priority Scheduling** (Preemptive & Non-Preemptive)
+## 8. Architecture
+Command line application with modular algorithm components.
 
----
+## 9. Project Structure
+- `cpu-scheduler/`: Contains source code.
+- `Makefile`: Build instructions.
 
-## 🚀 Quick Start Guide
+## 10. Prerequisites
+- GCC compiler.
+- Make.
 
+## 11. Installation
+1. Clone the repository.
+2. Run `make`.
+
+## 12. Configuration
+N/A
+
+## 13. Database Setup (if applicable)
+N/A
+
+## 14. Running the Project
 ```bash
-git clone https://github.com/RohithS03/process-scheduler-analyzer.git
-cd process-scheduler-analyzer
-
-# Compile with GCC
-gcc -O2 src/*.c -o scheduler_analyzer
-
-# Run analyzer
-./scheduler_analyzer
+make run
 ```
 
----
+## 15. Usage
+Provide the number of processes and details when prompted.
 
-## 📜 License
-Licensed under the [MIT License](LICENSE).
+## 16. Complete Walkthrough
+1. Execute `scheduler.exe`.
+2. Input processes manually or from file.
+3. Select algorithm.
+4. View metrics.
+
+## 17. Implementation Guide
+See `algorithms.c` for scheduling logic.
+
+## 18. Function/Class/Module Overview
+- `fcfs()`
+- `sjf()`
+- `priority_sched()`
+- `rr()`
+
+## 19. Algorithms (where applicable)
+- First Come First Serve
+- Shortest Job First
+- Priority Scheduling with Aging
+- Round Robin
+
+## 20. API Documentation (where applicable)
+N/A
+
+## 21. Testing Guide
+Run `make test`
+
+## 22. Verification Guide
+Review output metrics against expected values.
+
+## 23. Expected Results
+Metrics should correctly reflect standard scheduling calculations.
+
+## 24. Troubleshooting
+Check file inputs for correct formatting.
+
+## 25. Limitations
+Fixed size structures limit maximum processes.
+
+## 26. Security Considerations
+Input validation required for safe file parsing.
+
+## 27. Performance Considerations
+O(n log n) sorting for initial queues.
+
+## 28. Future Enhancements
+- GUI visualization.
+- Multi-core simulation.
+
+## 29. Learning Outcomes
+Deep understanding of OS dispatchers.
+
+## 30. Credits / References
+Silberschatz OS Concepts.
